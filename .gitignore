@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+*.o
+*.d
+contact-manager
+
+# Data files
+data/
+
+# Export files
+exports/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Core dumps (only in root directory)
+/core
+/core.*
+
+# Valgrind output
+vgcore.*
+*.log
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# AI Assistant directories
+.agents/
+.claude/
+.qodo/
+CLAUDE.md
